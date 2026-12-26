@@ -1,0 +1,17 @@
+name: nexclip_core
+description: Shared models, networking, security, clipboard sync engine, and storage contracts for NEXCLIP.
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  crypto: ^3.0.6
+  meta: ^1.16.0
+  path: ^1.9.1
+  uuid: ^4.5.1
+
+dev_dependencies:
+  lints: ^5.1.1
+  test: ^1.26.2

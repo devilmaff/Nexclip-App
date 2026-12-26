@@ -1,0 +1,36 @@
+name: nexclip_windows
+description: "NEXCLIP Windows desktop host for universal Wi-Fi clipboard synchronization."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  ffi: ^2.1.4
+  file_picker: ^8.3.7
+  nexclip_core:
+    path: ../shared_core
+  path: ^1.9.1
+  path_provider: ^2.1.5
+  provider: ^6.1.5
+  qr_flutter: ^4.1.0
+  shared_preferences: ^2.5.4
+  sqflite_common: ^2.5.6
+  sqflite_common_ffi: ^2.3.4
+  sqlite3_flutter_libs: ^0.5.32
+  win32: ^5.15.0
+  win32_registry: ^2.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/nexclip_logo.png

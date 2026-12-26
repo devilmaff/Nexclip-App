@@ -1,0 +1,20 @@
+library nexclip_core;
+
+export 'src/clipboard/clipboard_sync_guard.dart';
+export 'src/models/app_settings.dart';
+export 'src/models/clipboard_item.dart';
+export 'src/models/connection_status.dart';
+export 'src/models/discovered_device.dart';
+export 'src/models/file_transfer_record.dart';
+export 'src/models/paired_device.dart';
+export 'src/models/pairing_payload.dart';
+export 'src/models/sync_message.dart';
+export 'src/networking/file_transfer_client.dart';
+export 'src/networking/lan_discovery.dart';
+export 'src/networking/network_utils.dart';
+export 'src/networking/nexclip_ws_client.dart';
+export 'src/networking/nexclip_ws_server.dart';
+export 'src/networking/transport_contract.dart';
+export 'src/security/security_service.dart';
+export 'src/services/nexclip_sync_controller.dart';
+export 'src/storage/clipboard_repository.dart';
